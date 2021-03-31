@@ -1,4 +1,5 @@
 ifeq ($(TARGET_DEVICE),$(filter $(TARGET_DEVICE),X00TD X01BD))
+
 #
 # Automatically generated file. DO NOT MODIFY
 #
@@ -297,8 +298,6 @@ PRODUCT_PACKAGES += \
     libwvhidl \
     libxml \
     libxtadapter \
-    libxtwifi_server_protocol \
-    libxtwifi_server_protocol_uri_v3 \
     qcrilHalMarshal \
     qcril_hal_client \
     qcrild_librilutils \
@@ -701,9 +700,7 @@ PRODUCT_PACKAGES += \
     ssgqmigd \
     tftp_server \
     time_daemon \
-    xtra-daemon \
-    xtwifi-client \
-    xtwifi-inet-agent
+    xtra-daemon
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
@@ -712,4 +709,5 @@ PRODUCT_PACKAGES += \
     vendor_lib_libGLESv2_adreno_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so
+
 endif
