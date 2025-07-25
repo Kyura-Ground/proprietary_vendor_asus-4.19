@@ -1,4 +1,5 @@
 ifeq ($(TARGET_DEVICE),$(filter $(TARGET_DEVICE),X00TD X01BD))
+
 #
 # Automatically generated file. DO NOT MODIFY
 #
@@ -106,6 +107,7 @@ PRODUCT_COPY_FILES += \
     vendor/asus/sdm660-common/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
+    vendor.qti.diaghal-V1-ndk \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
@@ -718,4 +720,5 @@ PRODUCT_PACKAGES += \
     vendor_lib_libGLESv2_adreno_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so
+
 endif

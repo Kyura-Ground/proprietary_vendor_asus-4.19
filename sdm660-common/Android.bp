@@ -14,6 +14,31 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.qti.diaghal-V1-ndk",
+    owner: "asus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system/lib64/vendor.qti.diaghal-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
     name: "eglSubDriverAndroid",
     owner: "asus",
     strip: {
@@ -10635,36 +10660,7 @@ cc_prebuilt_library_shared {
                 "libgui",
                 "libandroid",
                 "libnativewindow",
-                "libcamera_client",
-                "libstagefright_foundation",
-                "libqdMetaData.system",
-                "libstagefright",
-                "libbase",
-                "libhardware_legacy",
-                "libhardware",
-                "libhidlbase",
-                "libhidlmemory",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "android.hardware.media.omx@1.0",
-                "android.hardware.camera.common@1.0",
-                "android.hardware.camera.provider@2.4",
-                "android.hardware.camera.device@1.0",
-                "android.hardware.camera.device@3.2",
-                "android.hardware.camera.device@3.3",
-                "android.hardware.camera.device@3.4",
-                "android.hardware.camera.device@3.5",
-                "android.hardware.camera.provider@2.5",
-                "android.hardware.camera.provider@2.6",
-                "libnativehelper",
-                "libandroid_runtime",
-                "libui",
-                "libmedia",
-                "libmedia_omx",
-                "libmedia_omx_client",
-                "libbinder",
-                "libGLESv2",
-                "libEGL",
+                "libmediandk",
                 "libc++",
                 "libc",
                 "libm",
@@ -10798,6 +10794,8 @@ cc_prebuilt_library_shared {
                 "libhidlmemory",
                 "libc",
                 "libcutils",
+                "libbinder_ndk",
+                "vendor.qti.diaghal-V1-ndk",
                 "libc++",
                 "libm",
                 "libdl",
