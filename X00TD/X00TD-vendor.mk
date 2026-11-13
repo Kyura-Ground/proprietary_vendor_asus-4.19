@@ -550,6 +550,9 @@ PRODUCT_PACKAGES += \
     libqfp-service \
     libvendor.goodix.hardware.fingerprint@1.0-service \
     libvendor.goodix.hardware.fingerprint@1.0 \
+    libmmparserextractor \
+    libmmosal \
+    libmmparser_lite \
     vendor.qti.hardware.fingerprint-V1.0-java \
     qfp-daemon \
     sensors.qti
