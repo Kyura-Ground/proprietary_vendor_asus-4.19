@@ -288,6 +288,7 @@ PRODUCT_PACKAGES += \
     librmp \
     librpmb \
     libsmemlog \
+    libsoc_helper \
     libssd \
     libsynergy_loc_api \
     libsystem_health_mon \
