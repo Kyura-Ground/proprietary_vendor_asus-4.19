@@ -7,6 +7,6 @@
 
 <permissions>
  <library name="com.qualcomm.qti.remoteSimlock.manager.remotesimlockmanagerlibrary"
-          file="/system_ext/framework/remotesimlockmanagerlibrary.jar"
+          file="/product/framework/remotesimlockmanagerlibrary.jar"
           dependency="com.qualcomm.qti.remoteSimlock.uimremotesimlocklibrary"/>
 </permissions>

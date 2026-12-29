@@ -6,6 +6,6 @@
 -->
 <permissions>
  <library name="com.qualcomm.qti.uimGbaManager.uimgbamanagerlibrary"
-          file="/system_ext/framework/uimgbamanagerlibrary.jar"
+          file="/product/framework/uimgbamanagerlibrary.jar"
           dependency="com.qualcomm.qti.uimGba.uimgbalibrary"/>
 </permissions>
